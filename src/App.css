@@ -1,0 +1,48 @@
+
+body {
+  margin: 0;
+  background-color: #f2f2f2;
+  font-family: Arial, sans-serif;
+}
+
+.posts {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.posts h1 {
+  color: #d62976;
+}
+
+.post {
+  width: 300px;
+  background-color: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.post p {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.post img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.post button {
+  margin-top: 12px;
+  padding: 10px 15px;
+  border: none;
+  background-color: #ccc8c9;
+  color: black;
+  border-radius: 6px;
+  cursor: pointer;
+}
